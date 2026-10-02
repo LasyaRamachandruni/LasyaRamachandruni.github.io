@@ -27,7 +27,49 @@
     <section id="projects">
       <h2>Featured Projects</h2>
       <div class="grid">
-        
+
+    <article class="card">
+      <h3>LLM Inference from Scratch</h3>
+      <p>GPT-2 inference in plain PyTorch with a hand-written KV cache (47× faster per token at 1,000 tokens of context), batched decoding (8.2× throughput) and speculative decoding verified to match the target model exactly.</p>
+      <div class="badges"><span class="badge">PyTorch</span><span class="badge">Transformers</span><span class="badge">KV Cache</span><span class="badge">Speculative Decoding</span></div>
+      <p><a class="link" href="https://github.com/LasyaRamachandruni/llm-inference-from-scratch" target="_blank" rel="noopener">View code →</a></p>
+    </article>
+    
+    <article class="card">
+      <h3>Agent Eval Harness</h3>
+      <p>Evaluation harness for tool-using LLM agents: sandboxed tasks with automatic checks and full traces, measuring success rate, consistency, cost and prompt-injection resistance across models.</p>
+      <div class="badges"><span class="badge">Python</span><span class="badge">LLM Agents</span><span class="badge">Evaluation</span><span class="badge">pytest</span></div>
+      <p><a class="link" href="https://github.com/LasyaRamachandruni/Agent-Eval-Harness" target="_blank" rel="noopener">View code →</a></p>
+    </article>
+    
+    <article class="card">
+      <h3>MiniVLA Benchmark</h3>
+      <p>Benchmarks vision-language-action inference (p50/p95/p99 latency, throughput, memory); INT8 quantization cut SmolVLM-256M size by 77%. Scales with Ray actors, Ray Serve and Ray Data.</p>
+      <div class="badges"><span class="badge">PyTorch</span><span class="badge">Ray</span><span class="badge">Ray Serve</span><span class="badge">ONNX Runtime</span></div>
+      <p><a class="link" href="https://github.com/LasyaRamachandruni/minivla-benchmark" target="_blank" rel="noopener">View code →</a></p>
+    </article>
+    
+    <article class="card">
+      <h3>NeuralEdge: Edge AI for Biosignals</h3>
+      <p>Pipeline for compact 1D-CNN sleep-staging and stress-detection models: quantization-aware training, pruning, ONNX export and TensorRT FP16/INT8 deployment on Jetson Nano and Raspberry Pi 4. Real Sleep-EDF data loading in progress.</p>
+      <div class="badges"><span class="badge">PyTorch</span><span class="badge">TensorRT</span><span class="badge">ONNX</span><span class="badge">Jetson Nano</span></div>
+      <p><a class="link" href="https://github.com/LasyaRamachandruni/NeuralEdge" target="_blank" rel="noopener">View code →</a></p>
+    </article>
+    
+    <article class="card">
+      <h3>Weather-Induced Infrastructure Failure Prediction</h3>
+      <p>Two-stage hurdle model (Random Forest + XGBoost, with a TCN option) predicting whether and how much weather damages infrastructure across all 50 states, from NOAA, Census, BEA and FRED data.</p>
+      <div class="badges"><span class="badge">XGBoost</span><span class="badge">PyTorch</span><span class="badge">scikit-learn</span><span class="badge">Streamlit</span></div>
+      <p><a class="link" href="https://github.com/LasyaRamachandruni/CS156Proj" target="_blank" rel="noopener">View code →</a></p>
+    </article>
+    
+    <article class="card">
+      <h3>Neural Reflexion Agent</h3>
+      <p>LangGraph loop where Gemini drafts, searches the web with Tavily, and revises with citations until a reward score stops improving; Streamlit UI to inspect each iteration.</p>
+      <div class="badges"><span class="badge">LangGraph</span><span class="badge">Gemini</span><span class="badge">Tavily</span><span class="badge">Streamlit</span></div>
+      <p><a class="link" href="https://github.com/LasyaRamachandruni/Neural-Reflexion-Agent" target="_blank" rel="noopener">View code →</a></p>
+    </article>
+            
     <article class="card">
       <h3>EdgeOpt: Edge-Optimized ONNX Models</h3>
       <p>Unified CLI for pruning, quantization, and benchmarking on Raspberry Pi and Jetson Nano; reduced model size by 73% and improved inference speed by 7× with >90% accuracy on CIFAR-10.</p>
