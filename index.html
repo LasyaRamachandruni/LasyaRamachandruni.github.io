@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Swathi Sri Lasya Mayukha Ramachandruni — Portfolio</title>
   <meta name="description" content="Portfolio of Swathi Sri Lasya Mayukha Ramachandruni" />
+  <meta name="color-scheme" content="light dark" />
+  <meta property="og:title" content="Lasya Ramachandruni — Portfolio" />
+  <meta property="og:description" content="ML systems, LLM inference and data engineering projects by Lasya Ramachandruni (M.S. Data Science, SJSU)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lasyaramachandruni.github.io/" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -30,187 +35,208 @@
 
     <article class="card">
       <h3>LLM Inference from Scratch</h3>
-      <p>GPT-2 inference in plain PyTorch with a hand-written KV cache (47× faster per token at 1,000 tokens of context), batched decoding (8.2× throughput) and speculative decoding verified to match the target model exactly.</p>
+      <p>GPT-2 inference in plain PyTorch with a hand-written KV cache (47× faster per token at 1,000 tokens of context), batched decoding (8.2× throughput), a continuous-batching server (1.91× the throughput of static batching at half the mean latency) and speculative decoding verified to match the target model exactly.</p>
       <div class="badges"><span class="badge">PyTorch</span><span class="badge">Transformers</span><span class="badge">KV Cache</span><span class="badge">Speculative Decoding</span></div>
       <p><a class="link" href="https://github.com/LasyaRamachandruni/llm-inference-from-scratch" target="_blank" rel="noopener">View code →</a></p>
     </article>
-    
+
     <article class="card">
       <h3>Agent Eval Harness</h3>
       <p>Evaluation harness for tool-using LLM agents: sandboxed tasks with automatic checks and full traces, measuring success rate, consistency, cost and prompt-injection resistance across models.</p>
       <div class="badges"><span class="badge">Python</span><span class="badge">LLM Agents</span><span class="badge">Evaluation</span><span class="badge">pytest</span></div>
       <p><a class="link" href="https://github.com/LasyaRamachandruni/Agent-Eval-Harness" target="_blank" rel="noopener">View code →</a></p>
     </article>
-    
+
+    <article class="card">
+      <h3>partner-gateway: API Gateway for Vehicle Partners</h3>
+      <p>Stateless REST gateway (OAuth 2.0) in front of a gRPC vehicle service with mutual TLS, with rate limits, retries, a circuit breaker, idempotency keys, Pub/Sub events and signed webhooks. With 30% of upstream calls failing, 97.6% of requests still succeed vs 71.1% without retries and the breaker.</p>
+      <div class="badges"><span class="badge">gRPC</span><span class="badge">OAuth 2.0</span><span class="badge">Redis</span><span class="badge">Cloud Run</span><span class="badge">Terraform</span></div>
+      <p><a class="link" href="https://github.com/LasyaRamachandruni/partner-gateway" target="_blank" rel="noopener">View code →</a></p>
+    </article>
+
+    <article class="card">
+      <h3>Battery Intelligence Platform</h3>
+      <p>Takes raw Li-ion cycler data into a validated lakehouse, runs process-control and reliability statistics, and predicts cycle life from the first 100 cycles with an uncertainty interval (Severson et al. 2019 dataset). Real-data run pending.</p>
+      <div class="badges"><span class="badge">DuckDB</span><span class="badge">Parquet</span><span class="badge">MLflow</span><span class="badge">FastAPI</span><span class="badge">Kafka</span></div>
+      <p><a class="link" href="https://github.com/LasyaRamachandruni/battery-intelligence-platform" target="_blank" rel="noopener">View code →</a></p>
+    </article>
+
+    <article class="card">
+      <h3>EV Charging Analytics &amp; Load Forecasting</h3>
+      <p>Hourly next-day charging load per site with an 80% interval, served by an API and a web app beside its backtest error. Query tuning cut a session-log page lookup on 2.9M rows from 249 ms to 0.23 ms. Real-data backtest pending.</p>
+      <div class="badges"><span class="badge">DuckDB</span><span class="badge">PostgreSQL</span><span class="badge">FastAPI</span><span class="badge">React</span></div>
+      <p><a class="link" href="https://github.com/LasyaRamachandruni/ev-charging-analytics" target="_blank" rel="noopener">View code →</a></p>
+    </article>
+
     <article class="card">
       <h3>MiniVLA Benchmark</h3>
       <p>Benchmarks vision-language-action inference (p50/p95/p99 latency, throughput, memory); INT8 quantization cut SmolVLM-256M size by 77%. Scales with Ray actors, Ray Serve and Ray Data.</p>
       <div class="badges"><span class="badge">PyTorch</span><span class="badge">Ray</span><span class="badge">Ray Serve</span><span class="badge">ONNX Runtime</span></div>
       <p><a class="link" href="https://github.com/LasyaRamachandruni/minivla-benchmark" target="_blank" rel="noopener">View code →</a></p>
     </article>
-    
+
     <article class="card">
       <h3>NeuralEdge: Edge AI for Biosignals</h3>
       <p>Pipeline for compact 1D-CNN sleep-staging and stress-detection models: quantization-aware training, pruning, ONNX export and TensorRT FP16/INT8 deployment on Jetson Nano and Raspberry Pi 4. Real Sleep-EDF data loading in progress.</p>
       <div class="badges"><span class="badge">PyTorch</span><span class="badge">TensorRT</span><span class="badge">ONNX</span><span class="badge">Jetson Nano</span></div>
       <p><a class="link" href="https://github.com/LasyaRamachandruni/NeuralEdge" target="_blank" rel="noopener">View code →</a></p>
     </article>
-    
+
     <article class="card">
       <h3>Weather-Induced Infrastructure Failure Prediction</h3>
       <p>Two-stage hurdle model (Random Forest + XGBoost, with a TCN option) predicting whether and how much weather damages infrastructure across all 50 states, from NOAA, Census, BEA and FRED data.</p>
       <div class="badges"><span class="badge">XGBoost</span><span class="badge">PyTorch</span><span class="badge">scikit-learn</span><span class="badge">Streamlit</span></div>
       <p><a class="link" href="https://github.com/LasyaRamachandruni/CS156Proj" target="_blank" rel="noopener">View code →</a></p>
     </article>
-    
+
     <article class="card">
       <h3>Neural Reflexion Agent</h3>
       <p>LangGraph loop where Gemini drafts, searches the web with Tavily, and revises with citations until a reward score stops improving; Streamlit UI to inspect each iteration.</p>
       <div class="badges"><span class="badge">LangGraph</span><span class="badge">Gemini</span><span class="badge">Tavily</span><span class="badge">Streamlit</span></div>
       <p><a class="link" href="https://github.com/LasyaRamachandruni/Neural-Reflexion-Agent" target="_blank" rel="noopener">View code →</a></p>
     </article>
-            
+
     <article class="card">
       <h3>EdgeOpt: Edge-Optimized ONNX Models</h3>
-      <p>Unified CLI for pruning, quantization, and benchmarking on Raspberry Pi and Jetson Nano; reduced model size by 73% and improved inference speed by 7× with >90% accuracy on CIFAR-10.</p>
+      <p>Unified CLI for pruning, quantization, and benchmarking on Raspberry Pi and Jetson Nano; reduced model size by 73% and improved inference speed by 7× with &gt;90% accuracy on CIFAR-10.</p>
       <div class="badges"><span class="badge">Python</span><span class="badge">ONNX</span><span class="badge">PyTorch</span><span class="badge">Raspberry Pi</span><span class="badge">Jetson Nano</span></div>
       <p><a class="link" href="https://github.com/LasyaRamachandruni/edgeopt" target="_blank" rel="noopener">View code →</a></p>
     </article>
-    
+
     <article class="card">
       <h3>Opti Research Buddy: AI Literature System</h3>
       <p>RAG system using LangChain, FAISS, and Google Gemini to synthesize across 100+ papers with a Streamlit UI.</p>
       <div class="badges"><span class="badge">LangChain</span><span class="badge">FAISS</span><span class="badge">Gemini</span><span class="badge">Streamlit</span></div>
       <p><a class="link" href="https://github.com/LasyaRamachandruni/OptiResearch-Buddy" target="_blank" rel="noopener">View code →</a></p>
     </article>
-    
+
     <article class="card">
       <h3>AI Twitter Assistant with Multi-Agent Reflection</h3>
-      <p>Dual-agent system with LangGraph + Gemini, 3 iterative critique cycles; boosted engagement potential by >30%; ~4,400 tokens/run with capped iterations.</p>
+      <p>Dual-agent system with LangGraph + Gemini, 3 iterative critique cycles; boosted engagement potential by &gt;30%; ~4,400 tokens/run with capped iterations.</p>
       <div class="badges"><span class="badge">LangGraph</span><span class="badge">Gemini</span><span class="badge">Python</span></div>
       <p><a class="link" href="https://github.com/LasyaRamachandruni/Langgraph_Reflection_Agent" target="_blank" rel="noopener">View code →</a></p>
     </article>
-    
+
     <article class="card">
       <h3>Basic React Agent with LangChain</h3>
       <p>Modular agent with ReAct for autonomous reasoning, tool integration, and model switching.</p>
       <div class="badges"><span class="badge">LangChain</span><span class="badge">ReAct</span><span class="badge">Gemini</span></div>
       <p><a class="link" href="https://github.com/LasyaRamachandruni/Basic_-React_Agent_Langchain" target="_blank" rel="noopener">View code →</a></p>
     </article>
-    
+
     <article class="card">
-      <h3>Customer Segmentation & Revenue Forecasting</h3>
+      <h3>Customer Segmentation &amp; Revenue Forecasting</h3>
       <p>K-Means + linear regression to improve budget accuracy by 28%.</p>
       <div class="badges"><span class="badge">Python</span><span class="badge">scikit-learn</span></div>
       <p></p>
     </article>
-    
+
     <article class="card">
       <h3>Conversational AI Platform</h3>
       <p>Voice-enabled interviews/training using Deepgram, Groq LLM, and Cartesia.</p>
       <div class="badges"><span class="badge">Deepgram</span><span class="badge">Groq</span><span class="badge">Cartesia</span></div>
       <p><a class="link" href="https://github.com/SaipranavSripathi/AITalks" target="_blank" rel="noopener">View code →</a></p>
     </article>
-    
+
     <article class="card">
       <h3>Student Performance Prediction Models</h3>
       <p>Improved SVM/MLP/XGBoost accuracy by 23% to support student assistance.</p>
       <div class="badges"><span class="badge">SVM</span><span class="badge">MLP</span><span class="badge">XGBoost</span><span class="badge">Python</span></div>
       <p></p>
     </article>
-    
+
       </div>
     </section>
 
     <section id="experience">
       <h2>Experience</h2>
       <div class="grid">
-        
+
     <div class="card">
       <h3>Business Analyst / Scrum Master — Incedo Inc.</h3>
       <p><em>Mar 2022 – Mar 2024</em></p>
       <ul><li>Led Agile sprints and microservices migration, +30% efficiency, -25% latency.</li><li>Automated QA testing, +20% coverage, -65% bugs.</li><li>Delivered KPI dashboards for exec decision-making.</li></ul>
     </div>
-    
+
     <div class="card">
       <h3>Undergraduate Research Assistant — JNTU(H)</h3>
       <p><em>Apr 2019 – Mar 2020</em></p>
       <ul><li>Built GAN-based image enhancement tools; improved quality metrics and downstream accuracy.</li><li>Optimized data pipelines for robust AI workflows.</li></ul>
     </div>
-    
+
       </div>
     </section>
 
     <section id="skills">
       <h2>Skills</h2>
       <div class="grid">
-        
+
     <div class="card">
       <h3>Languages</h3>
       <div class="badges"><span class="badge">Python</span><span class="badge">Java</span><span class="badge">C++</span><span class="badge">SQL</span><span class="badge">JavaScript</span></div>
     </div>
-    
+
 
     <div class="card">
       <h3>ML/DL</h3>
       <div class="badges"><span class="badge">TensorFlow</span><span class="badge">PyTorch</span><span class="badge">Keras</span><span class="badge">scikit-learn</span><span class="badge">NLP</span></div>
     </div>
-    
+
 
     <div class="card">
       <h3>Data</h3>
       <div class="badges"><span class="badge">Pandas</span><span class="badge">NumPy</span><span class="badge">FAISS</span><span class="badge">LangChain</span><span class="badge">LangGraph</span><span class="badge">LangSmith</span><span class="badge">Streamlit</span></div>
     </div>
-    
+
 
     <div class="card">
       <h3>Big Data</h3>
       <div class="badges"><span class="badge">Apache Spark</span><span class="badge">Hadoop</span><span class="badge">Airflow</span></div>
     </div>
-    
+
 
     <div class="card">
       <h3>Cloud</h3>
       <div class="badges"><span class="badge">AWS (Lambda, S3, DynamoDB)</span><span class="badge">IBM Cloud</span></div>
     </div>
-    
+
 
     <div class="card">
       <h3>DevOps</h3>
       <div class="badges"><span class="badge">Docker</span><span class="badge">Jenkins</span><span class="badge">Git</span><span class="badge">JIRA</span></div>
     </div>
-    
+
 
     <div class="card">
       <h3>Databases</h3>
       <div class="badges"><span class="badge">PostgreSQL</span><span class="badge">Firebase</span><span class="badge">DynamoDB</span></div>
     </div>
-    
+
 
     <div class="card">
       <h3>Viz</h3>
       <div class="badges"><span class="badge">Tableau</span><span class="badge">Matplotlib</span><span class="badge">Seaborn</span></div>
     </div>
-    
+
       </div>
     </section>
 
     <section id="education">
       <h2>Education</h2>
       <div class="grid">
-        
+
     <div class="card">
       <h3>M.S., Data Science — San Jose State University</h3>
       <p><em>Aug 2024 – Jul 2026</em></p>
       <p>GPA 3.90/4.00; Coursework: Machine Learning, Hypothesis Testing, Databases, Dimensionality Reduction</p>
     </div>
-    
+
     <div class="card">
       <h3>B.Tech, Computer Science — Gokaraju Rangaraju Institute of Engineering and Technology</h3>
       <p><em>Aug 2017 – Jul 2021</em></p>
       <p>Coursework: AI, Big Data, Cloud Computing, Data Structures; Thesis: RFM-based customer segmentation and predictive modeling</p>
     </div>
-    
+
       </div>
     </section>
 

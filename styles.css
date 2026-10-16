@@ -24,3 +24,12 @@ h2 { font-size: 24px; margin: 0 0 12px; }
 ul { margin: 8px 0 0 18px; }
 a.link { font-size: 14px; font-weight: 600; border-bottom: 1px solid #111; }
 a.link:hover { opacity: 0.7; }
+@media (prefers-color-scheme: dark) {
+  html, body { color:#e8e8e8; background:#111; }
+  header { background: linear-gradient(180deg, #1b1b1b, #111); }
+  header p.sub { color:#aaa; }
+  a.btn, a.link { border-color:#e8e8e8; }
+  .card { background:#181818; border-color:#2a2a2a; }
+  .badge { border-color:#3a3a3a; }
+  .footer { color:#999; border-top-color:#222; }
+}
